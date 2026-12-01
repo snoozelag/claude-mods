@@ -1,0 +1,8 @@
+{
+  "name": "rephrase",
+  "version": "0.4.0",
+  "description": "最後の応答を、表示する前に Opus で推敲して読みやすくする。言語を問わず動き、日本語には専用の指示と語の一覧を使う",
+  "author": {
+    "name": "Teruto Yamasaki"
+  }
+}

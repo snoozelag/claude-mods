@@ -1,0 +1,13 @@
+{
+  "name": "teruto-mods",
+  "owner": {
+    "name": "Teruto Yamasaki"
+  },
+  "plugins": [
+    {
+      "name": "rephrase",
+      "source": "./rephrase",
+      "description": "最後の応答を、表示する前に Opus で推敲して読みやすくする"
+    }
+  ]
+}
